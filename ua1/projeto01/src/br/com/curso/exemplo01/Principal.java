@@ -110,13 +110,12 @@ public class Principal {
                 cc.metodoA();
                 cc.metodoB();
                 cc.metodoC();
-                case 12:
-                    TesteErros te = new TesteErros();
-                    System.out.println("teste erro divisao");
-                    te.testeErro();
-                    System.out.println("teste erro escrita");
-                    te.testeErroEscrita();
-                    
+            case 12:
+                TesteErros te = new TesteErros();
+                System.out.println("teste erro divisao");
+                te.testeErro();
+                System.out.println("teste erro escrita");
+                te.testeErroEscrita();
 
             default:
                 // code block
